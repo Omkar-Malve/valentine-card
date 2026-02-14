@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: pink;
+}
+
+#myCard {
+    /* border: 2px solid black; */
+    width: 300px;
+    /* height: auto; */
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+    border-radius: 16px;
+    
+     position: relative;
+}
+
+h3 {
+    padding-bottom: 6px;
+    color: rgb(246, 28, 101);
+}
+p{
+    padding-bottom: 6px;
+}
+
+#btns {
+    padding: 12px;
+}
+
+button {
+    border: none;
+    padding: 6px 16px;
+    border-radius: 12px;
+}
+
+#submitBtn {
+    background-color: rgb(247, 81, 108);
+    color: white;
+    cursor: pointer;
+    margin-right: 12px;
+    font-size: 16px;
+}
+
+/* #noBtn {
+    background-color: rgb(225, 220, 220);
+} */
+#noBtn {
+    background-color: rgb(225, 220, 220);
+    position: absolute;
+}
+
+
+
+#yesContainer {
+    display: none;
+    background-color: white;
+    padding: 50px;
+    border-radius: 16px;
+}
